@@ -1,0 +1,18 @@
+[
+  {
+    "id": "sao-bernardo",
+    "title": "São Bernardo",
+    "author": "Graciliano Ramos",
+    "status": "Lido",
+    "rating": "5/5",
+    "note": "Narrativa seca e cortante; a estrutura em primeira pessoa expõe a dureza de Paulo Honório."
+  },
+  {
+    "id": "memorias-sargento-milicias",
+    "title": "Memórias de um Sargento de Milícias",
+    "author": "Manuel Antônio de Almeida",
+    "status": "Lendo agora",
+    "rating": "—",
+    "note": "Acompanhando as peripécias de Leonardo no Rio de Janeiro oitocentista."
+  }
+]

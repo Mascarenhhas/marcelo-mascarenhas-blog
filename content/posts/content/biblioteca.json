@@ -1,12 +1,12 @@
 [
   {
-    "id": "Policarpo",
+    "id": "policarpo",
     "title": "Triste Fim de Policarpo Quaresma",
     "author": "Lima Barreto",
     "status": "Lendo agora",
-    "rating": "--",
-    "note": "  O ufanismo insano do Major Quaresma o leva ao seu fim"
-  }
+    "rating": "—",
+    "note": "O ufanismo insano do Major Quaresma o leva ao seu fim."
+  },
   {
     "id": "capitaes-de-areia",
     "title": "Capitães de Areia",
@@ -14,7 +14,7 @@
     "status": "Lido",
     "rating": "5/5",
     "note": "A liberdade é como o Sol."
-  }
+  },
   {
     "id": "memorias-sargento-milicias",
     "title": "Memórias de um Sargento de Milícias",
@@ -22,21 +22,21 @@
     "status": "Lido",
     "rating": "4/5",
     "note": "Acompanhando as peripécias de Leonardo no Rio de Janeiro oitocentista."
-  }
-{
+  },
+  {
     "id": "o-cortico",
     "title": "O Cortiço",
     "author": "Aluísio de Azevedo",
     "status": "Lido",
     "rating": "5/5",
     "note": "Dona Bertoleza, João Romão, Jerônimo e Rita. São tantos personagens fantásticos."
-  }
+  },
   {
     "id": "os-verdadeiros-segredos-do-alquimista",
     "title": "Os Verdadeiros Segredos do Alquimista",
     "author": "Hans Holzer",
     "status": "Lido",
     "rating": "3/5",
-    "note": "O Imperador Rodolfo I de Habsburgo negava as relações humana em nome do poder místico."
+    "note": "O Imperador Rodolfo I de Habsburgo negava as relações humanas em nome do poder místico."
   }
 ]

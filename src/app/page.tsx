@@ -35,7 +35,6 @@ export default function HomePage() {
               />
             </div>
             <figcaption className="mt-2 text-[11px] text-[#5C5852] dark:text-[#A39E93]">
-              Bondinho da leitura
             </figcaption>
           </figure>
         </div>

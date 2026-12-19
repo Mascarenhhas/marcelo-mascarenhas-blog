@@ -1,10 +1,18 @@
 [
+   {
+    "id": "Sociedade-do-cansaco",
+    "title": "Soceidade do Cansaço",
+    "author": "Byung-Chul Han",
+    "status": "Lendo",
+    "rating": "-",
+    "note": "Do ponto de vista patológico, a compreensão da sociedade do século XXI, deixamos para trás o método imunológico e partimos para o entendimento neural uma vez que a partir do início deste século as doenças deixam de ser predominantimente bacteriológicas e passam a ter base neural.."
+  },
   {
     "id": "policarpo",
     "title": "Triste Fim de Policarpo Quaresma",
     "author": "Lima Barreto",
-    "status": "Lendo agora",
-    "rating": "—",
+    "status": "Lido",
+    "rating": "4/5",
     "note": "O ufanismo insano do Major Quaresma o leva ao seu fim."
   },
   {
